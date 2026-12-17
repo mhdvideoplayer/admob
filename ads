@@ -6,10 +6,10 @@
     "banner_enabled": true,
     "native_enabled": true,
     "interstitial_enabled": true,
-    "appOpen_id": "ca-app-pub-8750298422207600/5988941779",
-    "banner_id": "ca-app-pub-8750298422207600/5438277436",
-    "native_id": "ca-app-pub-8750298422207600/7351134068",
-    "interstitial_id": "ca-app-pub-8750298422207600/8583315529",
+    "appOpen_id": "ca-app-pub-3940256099942544/9257395921",
+    "banner_id": "ca-app-pub-3940256099942544/6300978111",
+    "native_id": "	ca-app-pub-3940256099942544/2247696110",
+    "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
     "interstitial_frequency": 3
   },
 }
